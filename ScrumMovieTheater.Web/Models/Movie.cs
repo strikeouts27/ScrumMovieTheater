@@ -1,3 +1,5 @@
+using System.ComponentModel.DataAnnotations;
+
 namespace ScrumMovieTheater.Web.Models
 {
     public class Movie
