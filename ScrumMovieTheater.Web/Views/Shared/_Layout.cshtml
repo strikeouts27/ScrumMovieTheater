@@ -20,26 +20,56 @@
 
 <body>
   <header>
-    <nav class="navbar bg-primary">
+    <nav class="navbar navbar-expand-lg bg-primary">
       <div class="container-fluid ">
         <!-- Font Awesome Clapperboard Icon-->
         <i class="fa-solid fa-clapperboard fa-lg"></i>
 
-      <ul class="navbar-nav">
+      
+      <ul class="navbar-nav me-auto">
+
+        <li class="nav-item dropdown">  
+            <a class="nav-link dropdown-toggle text-light btn btn-link mx-auto" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Find a Theatre 
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Dallas</a></li>
+              <li><a class="dropdown-item" href="#">Houston</a></li>
+              <li><a class="dropdown-item" href="#">San Antoino</a></li>
+            </ul>
+        </li>
+
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle text-light" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-          Find Your Theater
+            Movies
           </a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Action</a></li>
-            <li><a class="dropdown-item" href="#">Another action</a></li>
-            <li><a class="dropdown-item" href="#">Something else here</a></li>
+            <li><a class="dropdown-item" href="#">Now Showing</a></li>
+            <li><a class="dropdown-item" href="#">Coming Soon</a></li>
+            <li><a class="dropdown-item" href="#">All Movies</a></li>
           </ul>
         </li>
-      </ul>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-light" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Menus
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Entrees</a></li>
+            <li><a class="dropdown-item" href="#">Desserts</a></li>
+            <li><a class="dropdown-item" href="#">Drinks</a></li>
+          </ul>
+        </li>
+      
+        <li class="nav-item nav-link text-light btn btn-link mx-auto">
+          <a>Rewards</a>
+        </li>
         
+      </ul>
+ 
+      <ul class="navbar-nav"></ul>
         <div class="nav-item">
-          <a class="nav-link text-light text-end" href="#">Sign In</a>
+          <a class="nav-link text-light text-end btn btn-link" href="#">Sign In</a>
         </div>
 
     
@@ -61,6 +91,15 @@
         <div>Special Offers and Discounts</div>
         <div>Careers</div>
         <div>Events</div>
+        <div class="hstack gap-3">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-square-instagram"></i>
+          <i class="fa-brands fa-square-x-twitter"></i>
+          
+        </div>
+        
+        
+        
       </div>
 
       <div class="d-flex flex-column">
@@ -73,7 +112,7 @@
       </div>
 
       <div class="d-flex flex-column">
-        <div class="navbar-brand">Theaters</div>
+        <div class="navbar-brand">Events</div>
         <div class="">Dallas</div>
         <div class="">Houston</div>
         <div class="">Fort Worth</div>
