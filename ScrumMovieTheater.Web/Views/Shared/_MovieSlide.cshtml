@@ -1,0 +1,22 @@
+@model Movie
+
+<div class="carousel-item active">
+
+    <img src="@Model.ImageUrl" class="d-block w-100" alt="Dune Part Two">
+
+    <div class="carousel-caption text-start">
+        <h2>@Model.Title Rated - @Model.Rating</h2>
+        <p> @Model.Genre | @Model.ReleaseDate.Year</p>
+
+        <p>
+            @Model.Description
+        </p>
+
+        <div class="mt-auto text-end">
+            <a asp-controller="Movie" asp-action="GetMovie" asp-route-id="@Model.MovieID"
+               class="btn btn-primary stretched-link">View Movie</a>
+        </div>
+
+    </div>
+
+</div>

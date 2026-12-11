@@ -27,24 +27,19 @@
         <!-- Slide 1 -->
         <div class="carousel-item active">
 
-            <img src="https://images.placeholders.dev/"
-                 class="d-block w-100"
-                 alt="Dune Part Two">
 
-            <div class="carousel-caption text-start">
-                <h2>Dune: Part Two</h2>
-                <p>Sci-Fi | Adventure | 2024</p>
+            <!--<partial name="~/Views/Shared/_MovieSlide.cshtml" />-->
 
-                <p>
-                    Experience an epic adventure
-                    across the desert planet.
-                </p>
-
-                <a href="#" class="btn btn-warning">
-                    View Movie
-                </a>
-            </div>
-
+            @await Html.PartialAsync("_MovieSlide", new Movie
+            {
+                MovieID = 1,
+                Title = "Dune Part Two",
+                Description = "The epic conclusion to the Dune saga, where Paul Atreides faces his destiny.",
+                Rating = "PG-13",
+                Genre = "Sci-Fi | Adventure",
+                ReleaseDate = DateTime.Parse("2026-11-15"),
+                ImageUrl = "https://images.placeholders.dev/"
+            })
         </div>
 
         <!-- Slide 2 -->
