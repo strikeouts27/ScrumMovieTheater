@@ -14,23 +14,17 @@
     <div class="row g-3 mb-4">
 
         <div class="col-md-4">
-            <div class="card h-100">
-                <img src="https://images.placeholders.dev/"
-                class="card-img-top movie-img">
+            <!--<partial name="~/Views/Shared/_MovieCard.cshtml" /> --> 
 
-                <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">Movie 1</h5>
-
-                    <p class="card-text">
-                        <span>An exciting movie description goes here.</span>
-                        <span>Discover the story, characters, and adventure!</span>
-                    </p>
-
-                    <div class="mt-auto text-end">
-                        <a href="#" class="btn btn-primary stretched-link">Buy</a>
-                    </div>
-                </div>
-            </div>
+            @await Html.PartialAsync("_MovieCard", new Movie
+            {
+                MovieID = 1,
+                Title = "Movie 1",
+                Description = "An exciting movie description goes here. Discover the story, characters, and adventure!",
+                Rating = "PG-13",
+                ImageUrl = "https://images.placeholders.dev/"
+            })
+ 
         </div>
         
         <div class="col-md-4">
