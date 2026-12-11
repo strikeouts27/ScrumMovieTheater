@@ -1,7 +1,28 @@
+using Auth0.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authentication;
+using ScrumMovieTheater.Web.Helpers;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+if (builder.Configuration["UseFakeDevLogin"].Equals("true", StringComparison.CurrentCultureIgnoreCase))
+{
+    builder.Services.AddAuthentication("DevelopmentScheme")
+    .AddScheme<AuthenticationSchemeOptions, DevelopmentAuthHandler>("DevelopmentScheme", null);
+    builder.Services.AddAuthorization();
+}
+else
+{
+    /* https://manage.auth0.com/dashboard/us/dev-iy52fklqvibb5b8m/applications/f8isqivRoiCb2ZckyBchJMRzzHXLFtPN/quickstart/webapp/aspnet-core */
+    builder.Services.AddAuth0WebAppAuthentication(options =>
+    {
+        options.Domain = builder.Configuration["Auth0:Domain"];
+        options.ClientId = builder.Configuration["Auth0:ClientId"];
+        options.ClientSecret = builder.Configuration["Auth0:ClientSecret"];
+    });
+}
 
 var app = builder.Build();
 
