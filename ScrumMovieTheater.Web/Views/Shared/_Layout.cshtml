@@ -22,36 +22,45 @@
   <header>
     <nav class="navbar navbar-expand-lg bg-primary">
       <div class="container-fluid ">
-        <!-- Font Awesome Clapperboard Icon-->
-        <i class="fa-solid fa-clapperboard fa-lg"></i>
-
       
-      <ul class="navbar-nav me-auto">
-
-        <li class="nav-item dropdown">  
-            <a class="nav-link dropdown-toggle text-light btn btn-link mx-auto" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Find a Theatre 
-            </a>
-            <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="#">Dallas</a></li>
-              <li><a class="dropdown-item" href="#">Houston</a></li>
-              <li><a class="dropdown-item" href="#">San Antoino</a></li>
-            </ul>
+        
+      
+      <!-- Font Awesome Clapperboard Icon-->
+        
+      <ul class="navbar-nav me-auto">     
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link text-light">Home</a>
         </li>
 
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle text-light" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <a class="nav-link dropdown-toggle text-light btn btn-link mx-auto" href="#" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false"> 
+              <i class="fa-solid fa-clapperboard fa-lg"></i>
+            Find a Theatre
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Dallas</a></li>
+            <li><a class="dropdown-item" href="#">Houston</a></li>
+            <li><a class="dropdown-item" href="#">San Antoino</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-light" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
             Movies
           </a>
           <ul class="dropdown-menu">
             <li><a class="dropdown-item" href="#">Now Showing</a></li>
             <li><a class="dropdown-item" href="#">Coming Soon</a></li>
-            <li><a class="dropdown-item" href="#">All Movies</a></li>
+            <li><a asp-controller="Movies" asp-action="Index" class="dropdown-item">All Movies</a></li>
           </ul>
         </li>
 
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle text-light" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <a class="nav-link dropdown-toggle text-light" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
             Menus
           </a>
           <ul class="dropdown-menu">
@@ -60,17 +69,17 @@
             <li><a class="dropdown-item" href="#">Drinks</a></li>
           </ul>
         </li>
-      
+    
         <li class="nav-item nav-link text-light btn btn-link mx-auto">
           <a>Rewards</a>
         </li>
-        
+      
       </ul>
- 
+
       <ul class="navbar-nav"></ul>
-        <div class="nav-item">
-          <a class="nav-link text-light text-end btn btn-link" href="#">Sign In</a>
-        </div>
+      <div class="nav-item">
+        <a class="nav-link text-light text-end btn btn-link" href="#">Sign In</a>
+      </div>
 
     
       </div>

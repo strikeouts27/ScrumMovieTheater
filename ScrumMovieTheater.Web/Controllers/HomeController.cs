@@ -16,18 +16,11 @@ namespace ScrumMovieTheater.Web.Controllers
             return View();
         }
 
+
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
         {
             return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
-        }
-
-        public class MoviesController : Controller
-        {
-            public IActionResult Index()
-            {
-                return View();
-            }
         }
     }
 }
