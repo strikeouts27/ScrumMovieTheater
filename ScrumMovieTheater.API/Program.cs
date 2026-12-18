@@ -2,11 +2,14 @@ using Microsoft.EntityFrameworkCore;
 using MySqlConnector;
 using ScrumMovieTheater.API.Data;
 
+using Microsoft.AspNetCore.Mvc;
+[assembly: ApiController]
+
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
-builder.Services.AddControllersWithViews();
+builder.Services.AddControllers();
 
 // this code works with the asp.net secrets manager. it can store information from the connection string in app settings.
 
