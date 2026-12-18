@@ -8,5 +8,6 @@ public class AppDbContext : DbContext
             // Pass the options to the base DbContext class to configure the database connection
             : base(options)
     {
+        
     }
 }
