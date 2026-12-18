@@ -8,6 +8,21 @@ Everyone needs to run `dotnet user-secrets set "DefaultPassword" "{replace with 
 
 Source: [Microsoft Documentation](https://learn.microsoft.com/en-us/aspnet/core/security/app-secrets?view=aspnetcore-10.0&tabs=windows%2Cpowershell#set-a-secret)
 
+### Scaffolding the API database
+
+The API uses Pomelo with EF Core 9. For scaffolding, store a complete connection string locally in User Secrets; do not put the password in `appsettings.json` or generated source files:
+
+```sh
+dotnet user-secrets set "ConnectionStrings:ScaffoldConnection" "<complete MySQL connection string>" --project ScrumMovieTheater.API
+```
+
+Restore the local EF tool and scaffold into a separate directory without overwriting existing files:
+
+```sh
+dotnet tool restore
+dotnet ef dbcontext scaffold "Name=ConnectionStrings:ScaffoldConnection" Pomelo.EntityFrameworkCore.MySql --project ScrumMovieTheater.API --startup-project ScrumMovieTheater.API --context ScaffoldedDbContext --output-dir Data/Scaffolded --no-onconfiguring
+```
+
 ## UseFakeDevLogin
 Setting in appsettings.json for the fake developer login.
 Set this value to false if you want the website to run security for authentcation by its default way of everyone having to log in.
