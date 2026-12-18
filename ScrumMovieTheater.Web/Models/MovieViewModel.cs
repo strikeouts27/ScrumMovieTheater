@@ -2,7 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace ScrumMovieTheater.Web.Models
 {
-    public class Movie
+    public class MovieViewModel
     {
         [Key]
         public int MovieID { get; set; }
