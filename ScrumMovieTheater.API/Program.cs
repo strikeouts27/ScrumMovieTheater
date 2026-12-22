@@ -24,7 +24,7 @@ conStrBuilder.Password = builder.Configuration["DefaultPassword"]; // this is a 
 var connection = conStrBuilder.ConnectionString;
 
 // Add DbContext HERE
-builder.Services.AddDbContext<AppDbContext>(options =>
+builder.Services.AddDbContext<ScrummovietheaterContext>(options =>
     options.UseMySql(
         connection,
         ServerVersion.AutoDetect(
