@@ -1,5 +1,5 @@
 using System.ComponentModel.DataAnnotations;
-using ScrumMovieTheater.Models; 
+
 
 // View models are for the view to access data
 namespace ScrumMovieTheater.Models

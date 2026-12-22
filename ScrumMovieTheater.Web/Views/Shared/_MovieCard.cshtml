@@ -1,4 +1,5 @@
-@model Movie
+@using ScrumMovieTheater.Models
+@model Movie 
 
 <div class="card h-100">
     <img src="@Model.ImageUrl" class="card-img-top movie-img">
@@ -11,7 +12,7 @@
         </p>
 
         <div class="mt-auto text-end">
-            <a asp-controller="Movie" asp-action="GetMovie" asp-route-id="@Model.MovieID" class="btn btn-primary stretched-link">Buy</a>
+            <a asp-controller="Movie" asp-action="GetMovie" asp-route-id="@Model.MovieId" class="btn btn-primary stretched-link">Buy</a>
         </div>
     </div>
 </div>

@@ -1,14 +1,11 @@
 using Microsoft.AspNetCore.Mvc;
-using System.Collections.Generic;
-using ScrumMovieTheater.Web.Models;
+using ScrumMovieTheater.API.DbModels;
 
 namespace ScrumMovieTheater.Controllers
 {
     [Route("api/[controller]")]
-    public class AuditoriumController : ControllerBase
+    public class AuditoriumsController : ControllerBase
     {
-
-
         // GET api/values
         [HttpGet]
         public ActionResult<IEnumerable<Auditorium>> Get()

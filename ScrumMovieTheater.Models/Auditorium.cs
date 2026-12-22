@@ -1,4 +1,4 @@
-namespace ScrumMovieTheater.Web.Models
+namespace ScrumMovieTheater.Models
 {
     public class Auditorium
     {

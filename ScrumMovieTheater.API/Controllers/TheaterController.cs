@@ -1,5 +1,5 @@
 using Microsoft.AspNetCore.Mvc; 
-using ScrumMovieTheater.Models; 
+using ScrumMovieTheater.API.DbModels; 
 
 // View models are for the view to access data 
 namespace ScrumMovieTheater.API.Controllers
