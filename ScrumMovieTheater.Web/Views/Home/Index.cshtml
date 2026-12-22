@@ -3,7 +3,6 @@
 }
 
 <!-- NOTE: Placeholders currently being used for images --> 
-
 <!-- Partial View for Carousel -->
 <partial name="~/Views/Shared/_Carousel.cshtml" />
 
@@ -15,10 +14,9 @@
 
         <div class="col-md-4">
             <!--<partial name="~/Views/Shared/_MovieCard.cshtml" /> --> 
-
             @await Html.PartialAsync("_MovieCard", new Movie
             {
-                MovieID = 1,
+                MovieId = 1,
                 Title = "Movie 1",
                 Description = "An exciting movie description goes here. Discover the story, characters, and adventure!",
                 Rating = "PG-13",
