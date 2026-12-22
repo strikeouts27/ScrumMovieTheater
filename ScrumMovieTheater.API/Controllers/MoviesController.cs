@@ -1,5 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
-using ScrumMovieTheater.Models;
+using ScrumMovieTheater.API.DbModels;
 
 namespace ScrumMovieTheater.API.Controllers
 {
