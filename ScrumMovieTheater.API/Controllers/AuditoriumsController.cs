@@ -42,6 +42,16 @@ namespace ScrumMovieTheater.Controllers
         [HttpPost]
         public async Task<ActionResult<Auditorium>> Post([FromBody] Auditorium value)
         {
+            if (value.Capacity <= 0)
+            {
+                return BadRequest("Capacity must be greater than zero");
+            }
+
+            var theaterExists = await _context.Theaters.AnyAsync(t => t.TheaterId == value.TheaterId);
+            if (!theaterExists)
+            {
+                return BadRequest("Theater does not exist");
+            }
             _context.Auditoriums.Add(value);
             await _context.SaveChangesAsync();
             return CreatedAtAction(nameof(Get), new { id = value.AuditoriumId }, value);
@@ -51,6 +61,11 @@ namespace ScrumMovieTheater.Controllers
         [HttpPut("{id}")]
         public async Task<ActionResult> Put(int id, [FromBody] Auditorium value)
         {
+            var theaterExists = await _context.Theaters.AnyAsync(t => t.TheaterId == value.TheaterId);
+            if (!theaterExists)
+            {
+                return BadRequest("Theater does not exist");
+            }
             if(id != value.AuditoriumId)
             {
                 return BadRequest();
