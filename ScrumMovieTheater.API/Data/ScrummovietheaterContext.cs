@@ -17,7 +17,7 @@ public partial class ScrummovietheaterContext : DbContext
     {
     }
 
-    public virtual DbSet<Auditorium> Auditoria { get; set; }
+    public virtual DbSet<Auditorium> Auditoriums { get; set; }
 
     public virtual DbSet<Booking> Bookings { get; set; }
 
