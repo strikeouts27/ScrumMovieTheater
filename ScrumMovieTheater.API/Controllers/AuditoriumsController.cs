@@ -3,7 +3,7 @@ using ScrumMovieTheater.API.Data;
 using ScrumMovieTheater.API.DbModels;
 using Microsoft.EntityFrameworkCore;
 
-namespace ScrumMovieTheater.Controllers
+namespace ScrumMovieTheater.API.Controllers
 {
     [Route("api/auditoriums")]
     public class AuditoriumsController : ControllerBase
@@ -11,8 +11,9 @@ namespace ScrumMovieTheater.Controllers
 
         private readonly ScrummovietheaterContext _context;
         // Constructor for the controller, injecting the database context
-        /* 
         
+        /* 
+            Any Additional Notes will be added here. 
         */
 
         public AuditoriumsController(ScrummovietheaterContext context)
