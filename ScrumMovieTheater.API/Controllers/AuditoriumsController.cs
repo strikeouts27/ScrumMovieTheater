@@ -5,7 +5,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace ScrumMovieTheater.Controllers
 {
-    [Route("api/[controller]")]
+    [Route("api/auditorium")]
     public class AuditoriumsController : ControllerBase
     {
 
